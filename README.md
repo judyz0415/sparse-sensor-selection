@@ -2,7 +2,7 @@
 
 > Optimizing electrode placement for local field potential (LFP) recording in cortex using a sparse sensing approach (SEPIO) — validated in both biophysical simulation and a phantom sulcus model.
 
-![Poster](docs/interfacerice_poster.png)
+![image](docs/interfacerice_poster.png)
 
 ## Overview
 
